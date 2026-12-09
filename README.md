@@ -98,54 +98,6 @@ AI & Data Science
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muneerabegam678-svg&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=9F7A91&bg_color=FFF0F6" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muneerabegam678-svg&layout=compact&hide_border=true&title_color=FF69B4&text_color=9F7A91&bg_color=FFF0F6" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=muneerabegam678-svg&hide_border=true&background=FFF0F6&ring=FF69B4&fire=EF93C4&currStreakLabel=FF69B4&sideLabels=9F7A91&dates=9F7A91" />
-
-</div>
-
----
-
-<!--
-Create .github/workflows/snake.yml
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
----
 
 ## 💌 Connect With Me
 
