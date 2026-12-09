@@ -114,24 +114,6 @@ AI & Data Science
 
 ---
 
-## 🌷 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muneerabegam678-svg&bg_color=FFF0F6&color=9F7A91&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/muneerabegam678-svg/muneerabegam678-svg/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
 <!--
 Create .github/workflows/snake.yml
 
